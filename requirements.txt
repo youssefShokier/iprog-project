@@ -1,0 +1,6 @@
+pandas
+scikit-learn
+surprise
+streamlit
+numpy
+matplotlib
